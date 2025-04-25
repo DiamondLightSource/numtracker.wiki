@@ -38,7 +38,7 @@ volume mounts has been merged.
 
 This can be done by anyone with admin rights to the beamline being configured
 and is possible via the graphql interface. To work with the authentication, it
-may be easiest to use the [[CLI|_cli]].
+may be easiest to use the [[CLI|cli]].
 
 ```bash
 numtracker client configure ixx \
