@@ -96,8 +96,8 @@ be configured in a file in `~/.config/numtracker/config` where they should be
 provided in `key = value` format (with keys `host` and `auth`).
 
 ```toml
-host = https://numtracker.example.com
-auth = https://authn.example.com/realms/master
+host = "https://numtracker.example.com"
+auth = "https://authn.example.com/realms/master"
 ```
 
 With these values set the command line flags can still be used to override

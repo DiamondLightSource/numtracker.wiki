@@ -11,7 +11,7 @@ limited API surface such as numtracker it is possible to build them manually.
 ## Making queries
 
 It is possible to wrap the queries in application specific types if it makes
-code cleared but the underlying requests are possible using the http library
+code clearer but the underlying requests are possible using the http library
 directly.
 
 ```python
