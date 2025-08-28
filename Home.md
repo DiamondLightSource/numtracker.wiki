@@ -12,19 +12,19 @@ included - the graphiql IDE and the CLI client.
   in [static/service_schema.graphql] or via the built command as `numtracker
   schema`.
 
-* [[Python|python.md]]
+* [[Python|python]]
 
   Basic overview of making graphQL requests from python. This does not use any
   third party libraries but should be enough for basic use.
 
-* [[Graphiql|graphiql.md]]
+* [[Graphiql|graphiql]]
 
   The third party graphQL IDE made available on the `/graphiql` endpoint when
   the service is running. This offers autocompletion and documentation to make
   the API more discoverable. On the downside, when interacting with an
   authenticated service, this requires more work to provide authentication.
 
-* [[CLI|cli.md]]
+* [[CLI|cli]]
 
   To make it easier to interact with an authenticated service or to use the
   service without a browser, there is a CLI client that covers most of the API
@@ -35,4 +35,4 @@ included - the graphiql IDE and the CLI client.
 Configuring a new beamline requires some configuration via the graphQL API and
 potentially a change to the deployment if GDA interaction is required.
 
-For details, see [[Configuring a new beamline|new_beamline.md]]
+For details, see [[Configuring a new beamline|new_beamline]]
