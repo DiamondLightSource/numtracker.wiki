@@ -14,6 +14,35 @@ for individual subcommands.
 > option.
 >
 > `numtracker client --host https://numtracker.example.com configuration`
+>
+> If authentication is required, the auth provider can be set via the `--auth`
+> option.
+>
+> `numtracker client --auth https://authn.example.com/realms/master`
+
+## Accessing the CLI
+
+The CLI client is the same binary/executable as the numtracker service. To
+access the command, you can either build locally or use the published container.
+
+### Building locally
+
+> [!NOTE]
+> This relies on having the rust toolchain available. If it is not, the container
+> approach is recommended.
+
+Clone the numtracker repository and from the root of the project run `cargo
+build --release`. This will build an executable at
+`./target/release/numtracker` which can then be used directly or moved to a
+directory on your `$PATH`.
+
+### Using a container
+
+Using a container means you don't need the rust toolchain available, only that
+you have some container runner (`podman` or `docker`). This can make it easier
+but requires extra steps if persistence is required.
+
+See [[Running Locally|running_locally]] for details.
 
 ## Available Commands
 
