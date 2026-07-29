@@ -12,7 +12,7 @@ of numtracker used by the central deployment.
    has been incremented for the changes and choose "Create new tag on publish".
 1. For 'Target' choose 'main' unless patching a previous version.
 1. For the 'Release Title', follow the format of previous releases - `vX.Y.Z -
-   Very brief highlight`
+   Very Brief Highlight`
 1. Under the 'Release notes' sections, select the previous tag from the drop
    down and choose `Generate release notes`
 1. The generated release notes are based purely on PRs and is not useful in its
@@ -23,7 +23,7 @@ of numtracker used by the central deployment.
    * 'What's Changed' for new features and user facing updates
    * 'Fixed' for bugfixes
    * 'Housekeeping' for dependency updates/chores
-   * 'Internal' for implementation changes that don't effect behaviour
+   * 'Internal' for implementation changes that don't affect behaviour
    * 'Deployment' for changes to helm charts
 1. The automatic 'New Contributors' section can be left as is
 1. Select "Set as pre-release" and "Set as latest release" as appropriate - most
